@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raoua Studio — Privacy Policy and Terms and Conditions.">
+  <title>Legal — Raoua Studio</title>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('raoua-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var savedLang = localStorage.getItem('raoua-lang');
+        if (savedLang === 'ar') {
+          document.documentElement.setAttribute('lang', 'ar');
+          document.documentElement.setAttribute('dir', 'rtl');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Raoua Studio Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text" data-i18n="brandName">Raoua Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="store.html" data-i18n="navStore">Store</a>
+        <a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a>
+        <a href="legal.html#terms" data-i18n="footerTerms">Terms and Conditions</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="lang-toggle" type="button" aria-label="Switch language to Arabic">
+          <span id="lang-label">AR</span>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" aria-pressed="false">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <a href="index.html" data-i18n="navHome">Home</a>
+    <a href="store.html" data-i18n="navStore">Store</a>
+    <a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a>
+    <a href="legal.html#terms" data-i18n="footerTerms">Terms and Conditions</a>
+  </nav>
+
+  <div class="header-spacer" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="legal-title">
+      <div class="container">
+        <span class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span data-i18n="legalEyebrow">Trust &amp; Transparency</span>
+        </span>
+        <h1 id="legal-title" data-i18n="legalTitle">Legal Information</h1>
+        <p data-i18n="legalSubtitle">
+          Review how Raoua Studio handles browser preferences, demo data, and usage guidelines.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container legal-wrapper">
+        <div class="tablist" role="tablist" aria-label="Legal documents">
+          <button
+            class="tab-btn"
+            id="tab-privacy"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-privacy"
+            tabindex="0"
+            data-tab="privacy"
+            data-i18n="tabPrivacy"
+          >
+            Privacy Policy
+          </button>
+          <button
+            class="tab-btn"
+            id="tab-terms"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-terms"
+            tabindex="-1"
+            data-tab="terms"
+            data-i18n="tabTerms"
+          >
+            Terms and Conditions
+          </button>
+        </div>
+
+        <!-- Privacy Policy Tab Panel -->
+        <article
+          class="legal-panel"
+          id="panel-privacy"
+          role="tabpanel"
+          aria-labelledby="tab-privacy"
+          tabindex="0"
+        >
+          <h2 data-i18n="privacyHeading">Privacy Policy</h2>
+          <p class="legal-meta" data-i18n="privacyUpdated">Last updated: December 19, 2026 · Placeholder Milestone #1 policy</p>
+
+          <h3 data-i18n="privacySec1Title">1. Overview</h3>
+          <p data-i18n="privacySec1Body">
+            Raoua Studio respects your privacy. This Milestone #1 website is a static front-end demonstration and does not operate a backend server, user accounts, or payment processing.
+          </p>
+
+          <h3 data-i18n="privacySec2Title">2. Information Stored Locally</h3>
+          <p data-i18n="privacySec2Body">
+            To enhance your browsing experience, the site stores a small set of preferences strictly in your browser using localStorage:
+          </p>
+          <ul>
+            <li data-i18n="privacyLi1">Color theme preference (light or dark mode).</li>
+            <li data-i18n="privacyLi2">Language and reading direction (English LTR or Arabic RTL).</li>
+            <li data-i18n="privacyLi3">Store layout view preference (grid or list) and demo cart items.</li>
+          </ul>
+
+          <h3 data-i18n="privacySec3Title">3. Third-Party Requests</h3>
+          <p data-i18n="privacySec3Body">
+            The E-Store page fetches read-only product and category data from fakestoreapi.com. No personal information or shopping cart state is transmitted to that API.
+          </p>
+
+          <h3 data-i18n="privacySec4Title">4. Your Choices &amp; Controls</h3>
+          <p data-i18n="privacySec4Body">
+            You can clear your saved theme, language, layout, and cart items at any time by clearing your browser's site data for this domain.
+          </p>
+
+          <h3 data-i18n="privacySec5Title">5. Contact</h3>
+          <p data-i18n="privacySec5Body">
+            If you have questions about this placeholder policy, please reach out via the contact section on the Home page or at hello@raouastudio.example.
+          </p>
+        </article>
+
+        <!-- Terms and Conditions Tab Panel -->
+        <article
+          class="legal-panel"
+          id="panel-terms"
+          role="tabpanel"
+          aria-labelledby="tab-terms"
+          tabindex="0"
+          hidden
+        >
+          <h2 data-i18n="termsHeading">Terms and Conditions</h2>
+          <p class="legal-meta" data-i18n="termsUpdated">Last updated: December 19, 2026 · Placeholder Milestone #1 terms</p>
+
+          <h3 data-i18n="termsSec1Title">1. Acceptance of Terms</h3>
+          <p data-i18n="termsSec1Body">
+            By accessing and browsing the Raoua Studio website, you agree to these placeholder terms created for Milestone #1 evaluation and demonstration purposes.
+          </p>
+
+          <h3 data-i18n="termsSec2Title">2. Demo Storefront Disclaimer</h3>
+          <p data-i18n="termsSec2Body">
+            All products, prices, descriptions, and images shown in the E-Store originate from the public Fake Store API. No real purchases, orders, or shipments are processed on this site.
+          </p>
+
+          <h3 data-i18n="termsSec3Title">3. Upcoming Projects</h3>
+          <p data-i18n="termsSec3Body">
+            Projects labeled "Coming soon" represent planned concepts and are intentionally disabled until future milestones are released.
+          </p>
+
+          <h3 data-i18n="termsSec4Title">4. Intellectual Property</h3>
+          <p data-i18n="termsSec4Body">
+            The Raoua Studio branding, layout design, stylesheet architecture, and custom JavaScript code belong to the project repository owner unless otherwise noted.
+          </p>
+
+          <h3 data-i18n="termsSec5Title">5. Limitation of Liability</h3>
+          <p data-i18n="termsSec5Body">
+            This demonstration site is provided "as is" without warranties of any kind. External API availability and network performance are outside the control of this application.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Identical Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">R</span>
+            <span class="brand-text" data-i18n="brandName">Raoua Studio</span>
+          </a>
+          <p class="footer-desc" data-i18n="footerDesc">
+            Modern software engineering studio crafting accessible web applications and digital commerce experiences.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footerNavHeading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="store.html" data-i18n="navStore">Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footerLegalHeading">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a></li>
+            <li><a href="legal.html#terms" data-i18n="footerTerms">Terms and Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> <span data-i18n="brandName">Raoua Studio</span>. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span data-i18n="footerMilestone">Milestone #1 · HTML, CSS &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/legal.js" defer></script>
+</body>
+</html>
